@@ -1,0 +1,1 @@
+Dia 0: Instale todo el setup e hice un hola.py.
