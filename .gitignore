@@ -1,5 +1,6 @@
 datos.json
 *.db
+PLAN_RADAR_CUOTAS.md
 
 .venv/
 .env
